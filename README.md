@@ -3,8 +3,6 @@
 ## wotcher
 wotcher is a digital raise-to-wake LED watch, with 72 LEDs. It uses something called charlieplexing to make all the lights glow at once. 
 
-<img src="assets/image.png" width= "500px">
-
 ## circuit design
 Charlieplexing is a method to limit current & control many LED's with only a couple of microcontroller pins, by switching between LEDs really fast so it looks like they're always on, due to the phenomenon of persistence of vision.
 
